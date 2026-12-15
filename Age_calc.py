@@ -100,7 +100,11 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-st.subheader("📅 Enter Your Birth Details")
+#st.subheader("📅 Enter Your Birth Details")
+st.markdown(
+    "<h3 style='text-align: center;'>📅 Enter Birth Details</h3>",
+    unsafe_allow_html=True
+)
 
 dob = st.date_input(
     "Date of Birth",
