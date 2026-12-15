@@ -28,6 +28,7 @@ st.markdown("""
     text-align: center;
     color: white;
     margin-top: 20px;
+    margin-bottom: 30px;
     overflow: visible;
     display: flex;
     flex-direction: column;
@@ -99,7 +100,6 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="section">', unsafe_allow_html=True)
 st.subheader("📅 Enter Your Birth Details")
 
 dob = st.date_input(
